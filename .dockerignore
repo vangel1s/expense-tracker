@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.db-journal
+*.log
+*.tar
+venv/
+.idea/
+.DS_Store
+DB/ExpenseTracker.db

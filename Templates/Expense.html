@@ -1,0 +1,29 @@
+<html>
+<head>
+    <title>Expenses</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>Expenses</h1>
+    <table>
+        <tr>
+            <th>Expense</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Updated At</th>
+        </tr>
+        {% for expense in expenses %}
+        <tr>
+            <td>{{ expense.expense_name }}</td>
+            <td>{{ expense.amount }}</td>
+            <td>{{ expense.category.name if expense.category else 'None' }}</td>
+            <td>{{ expense.updated_at }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
